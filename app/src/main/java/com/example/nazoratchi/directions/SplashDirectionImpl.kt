@@ -1,0 +1,1 @@
+// Xato paket, o'chirildi
